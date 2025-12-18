@@ -4,21 +4,21 @@
 ![Lint](https://github.com/MiguelHG2351/abari-ai/workflows/Lint/badge.svg)
 ![Docker](https://github.com/MiguelHG2351/abari-ai/workflows/Docker/badge.svg)
 
-Machine Learning project for sales forecasting using Prophet and other ML techniques.
+Proyecto de *Machine Learning* para pronóstico de ventas usando Prophet y otras técnicas de ML.
 
-## Project Structure
+## Estructura del proyecto
 
-```
+```text
 ml-project/
-├── src/                    # Project source code (functions, libs, workflows)
-├── tests/                  # Unit tests (pytest) for the different functions
-├── notebooks/              # Directory for storing notebooks
-├── data/                   # Project data for local tests or outputs (not tracked by version control)
-├── docs/                   # Project documentation
-├── README.md              # Project README
-├── requirements.txt       # Default Python requirements file
-├── setup.py               # Python package setup file
-└── LICENSE                # License file
+├── src/                    # Código fuente del proyecto (funciones, librerías, flujos de trabajo)
+├── tests/                  # Pruebas unitarias (pytest) para las diferentes funciones
+├── notebooks/              # Directorio para almacenar notebooks
+├── data/                   # Datos del proyecto para pruebas locales o salidas (no se rastrea con control de versiones)
+├── docs/                   # Documentación del proyecto
+├── README.md               # README del proyecto
+├── requirements.txt        # Archivo de requisitos por defecto de Python
+├── setup.py                # Archivo de configuración del paquete Python
+└── LICENSE                 # Archivo de licencia
 ```
 
 ## Installation
