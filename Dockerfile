@@ -1,5 +1,5 @@
 # Multi-stage build for Python ML application
-FROM python:3.10-slim as builder
+FROM python:3.14-slim as builder
 
 # Set working directory
 WORKDIR /app
@@ -15,7 +15,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --user -r requirements.txt
 
 # Final stage
-FROM python:3.10-slim
+FROM python:3.14-slim
 
 # Set working directory
 WORKDIR /app
